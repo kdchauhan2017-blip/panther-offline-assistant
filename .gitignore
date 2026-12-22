@@ -1,0 +1,7 @@
+# Model weights and native libraries are downloaded, not committed
+app/assets/
+app/lib/
+build/
+*.apk
+*.jks
+*.keystore
